@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://www.jqueryscript.net/css/jquerysctipttop.css" rel="stylesheet" type="text/css">
+<link href="css/jCirclize.css" rel="stylesheet">
+  <script src="js/jquery.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  <style>
+.btn {
+  display: inline-block;
+  margin: 1em;
+  text-transform: uppercase;
+  padding: 1em 1.5em;
+  background: none;
+  color:white;  
+  font-weight: bold;
+  position: relative;
+  transition:color 0.25s ease;
+  border:3px solid #15baf1;
+}
+.btn::after {
+  position: absolute;
+  content: '';
+  top:0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background-color: #15baf1;
+  transform-origin:left;
+  transition:width 0.25s ease;
+  z-index:-1;
+}
+
+.btn:hover::after {
+  width: 100%;
+}
+</style>
+
+  <script>
+   $(window).scroll(function() {
+    if($(this).scrollTop() > 80  )/*height in pixels when the navbar becomes non opaque*/ 
+    {
+        $('.opaque-navbar').addClass('opaque');
+    } else {
+        $('.opaque-navbar').removeClass('opaque');
+    }
+});
+  </script>
+  
+</head>
+<body>
+<div class="wraper-home-menu">
+	<div class="navbar navbar-fixed-top opaque-navbar">
+	  <div class="container">
+	    <a class="navbar-brand" href="#"><img class="home-menu-img" src="img/logo.png"></a>
+		<div class="navbar-header">
+		  <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navMain">
+	        <span class="glyphicon glyphicon-chevron-right" style="color:white;"></span>
+	      </button>
+        </div>
+		<div class="collapse navbar-collapse" id="navMain">
+		  <ul class="nav navbar-nav pull-right">
+			<li class="active menu-li"><a href="index.html">HOME</a></li>
+			<li><div class="dot-box1"></div></li>
+			<li class="menu-li"><a href="about.html">ABOUT</a></li>
+			<li><div class="dot-box1"></div></li>
+			<li class="menu-li"><a href="project.html">PROJECT</a></li>
+			<li><div class="dot-box1"></div></li>
+			<li class="menu-li"><a href="blog.html">BLOG</a></li>
+			<li><div class="dot-box1"></div></li>
+			<li class="menu-li"><a href="contact.html">CONTACT</a></li> 
+		  </ul>
+		</div>
+	  </div>
+	</div>
+<!----------------------->
+<div class="wraper-slider">
+  <div id="myCarousel" class="carousel slide" data-ride="carousel">
+    <!-- Indicators -->
+    <ol class="carousel-indicators">
+      <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+      <li data-target="#myCarousel" data-slide-to="1"></li>
+      <li data-target="#myCarousel" data-slide-to="2"></li>
+    </ol>
+
+    <!-- Wrapper for slides -->
+    <div class="carousel-inner">
+	 <div class="item active">
+	 <div class="card-cover">
+	  <div class="card">
+      <img src="img/01.jpg" width="100%" height="600px">
+	  </div>
+		<div class="carousel-caption">
+			<h3 class="slide-part1">Tears of Joy</h3>
+			<p class="slide-part2">Discovering the Univers</p>
+			<button class="btn slide-part3">START NOW!</button>
+		</div>
+		</div>
+	 </div>
+
+      <div class="item">
+	  <div class="card-cover">
+	  <div class="card">
+      <img src="img/02.jpg" width="100%" height="600px">
+	  </div>
+			<div class="carousel-caption">
+				<div class="row">
+				 <div class="col-md-6">
+					<h3 class="slide-part1">It's a brilliant</h3>
+					<p class="slide-part2">surface in that sunlight</p>
+					<button class="btn slide-part3">READ MORE</button>
+				 </div>
+				<div class="col-md-6">
+					<img class="as-img" src="img/astronaut.png">
+				</div>
+				</div>
+			</div>
+			
+	  </div>
+	  </div>
+	  <div class="item">
+	  <div class="card-cover">
+	  <div class="card">
+      <img src="img/03.jpg" width="100%" height="600px">
+	  </div>
+			<div class="carousel-caption">
+			<h3 class="slide-part1">We come in peace</h3>
+			<p class="slide-part2">for all mankind</p>
+			<button class="btn slide-part3">LEARN MORE</button>
+			</div>
+	   </div>
+	</div>
+  </div>
+  </div>
+    <!-- Left and right controls -->
+    <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+      <span class="glyphicon glyphicon-chevron-left"></span>
+      <span class="sr-only">Previous</span>
+    </a>
+    <a class="right carousel-control" href="#myCarousel" data-slide="next">
+      <span class="glyphicon glyphicon-chevron-right"></span>
+      <span class="sr-only">Next</span>
+    </a>
+  </div>
+</div>
+<!-- info section start -->
+<div class="wraper-info">
+	<h1 class="info-h1">WE ARE AN ASTRONOMY COMPANY</h1>
+	<div class="line"><div class="dot-box "></div></div>
+	<h5 class="info-h5">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras risus risus, convallis eu nisi in, pretium blandit purus.<br> Nam eu tempor justo, vitae tempor enim. Nam ornare rhoncus rutrum. In est mi, blandit vel interdum eget,<br> fermentum a sapien. Quisque vitae ipsum nunc.</h5>
+	<!-- div section -->
+	<div class="wraper-details">
+		<div class="row">
+			<div class="col-md-3 col-xs-12 col-sm-6">
+				<div class="detail-part">
+					<span class="glyphicon glyphicon-certificate icon"></span>
+					<div class="overlay"></div>
+					<h3 class="detail-h1">SOLAR SYSTEM</h3>
+					<p class="detail-p">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+					<a  class="detail-a" href="">READ MORE<i  class="glyphicon glyphicon-arrow-right icon-a"></i></a>
+				</div>
+			</div>
+			<div class="col-md-3 col-xs-12 col-sm-6">
+				<div class="detail-part">
+					<span class="glyphicon glyphicon-globe icon"></span>
+					<div class="overlay"></div>
+					<h3 class="detail-h1">PLANET EARTH</h3>
+					<p class="detail-p">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+					<a  class="detail-a" href="">READ MORE<i  class="glyphicon glyphicon-arrow-right icon-a"></i></a>
+				</div>
+			</div>
+			<div class="col-md-3 col-xs-12 col-sm-6">
+				<div class="detail-part">
+					<span class="glyphicon glyphicon-plane icon"></span>
+					<div class="overlay"></div>
+					<h3 class="detail-h1">SPACE PROJECTS</h3>
+					<p class="detail-p">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+					<a  class="detail-a" href="">READ MORE<i  class="glyphicon glyphicon-arrow-right icon-a"></i></a>
+				</div>
+			</div>
+			<div class="col-md-3 col-xs-12 col-sm-6">
+				<div class="detail-part">
+					<span class="glyphicon glyphicon-record icon"></span>
+					<div class="overlay"></div>
+					<h3 class="detail-h1">ASTRONOMY IDEAS</h3>
+					<p class="detail-p">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+					<a  class="detail-a" href="">READ MORE<i  class="glyphicon glyphicon-arrow-right icon-a"></i></a>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<!-- info section end-->
+<!-- solar section start -->
+<div class="wraper-solar">
+	<div class="wraper-col">
+		<div class="row">
+			<div class="col-md-6 col-sm-6 col-xs-12">
+				<h2>SOLAR SYSTEM</h2>
+				<div class="col-div">
+					<ul class="nav nav-tabs">
+						<li class="myactive"><a data-toggle="tab" href="#home">Planets</a></li>
+						<li><a data-toggle="tab" href="#menu1">Comets</a></li>
+						<li><a data-toggle="tab" href="#menu2">Asteroids</a></li>
+				  </ul>
+					<div class="tab-content">
+						<div id="home" class="tab-pane fade in active">
+						  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi et ullamcorper erat. Aenean nec eros fermentum, facilisis nibh laoreet, pharetra turpis. Curabitur id velit arcu. Ut arcu tortor, semper vitae porttitor eget, convallis et diam. Pellentesque viverra sem mauris, sed ultricies erat rhoncus quis.Donec porta varius mauris in commodo. Nam consectetur eget nisi eget auctor.</p>
+						</div>
+						<div id="menu1" class="tab-pane fade">
+						  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi et ullamcorper erat. Aenean nec eros fermentum, facilisis nibh laoreet, pharetra turpis. Curabitur id velit arcu. Ut arcu tortor, semper vitae porttitor eget, convallis et diam. Pellentesque viverra sem mauris, sed ultricies erat rhoncus quis.Donec porta varius mauris in commodo. Nam consectetur eget nisi eget auctor.</p>
+						</div>
+						<div id="menu2" class="tab-pane fade">
+						  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi et ullamcorper erat. Aenean nec eros fermentum, facilisis nibh laoreet, pharetra turpis. Curabitur id velit arcu. Ut arcu tortor, semper vitae porttitor eget, convallis et diam. Pellentesque viverra sem mauris, sed ultricies erat rhoncus quis.Donec porta varius mauris in commodo. Nam consectetur eget nisi eget auctor.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-6 col-sm-6 col-xs-12">
+				<h2>PLANETS</h2>
+				<div class="progress" style="background:#213046;height:35px;">
+					<div class="progress-bar" role="progressbar" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100" style="width:72%;background:#14a5d3;">
+					  <span class="planet">Mercury</span>
+					  <span class="percent">72%</span>
+					</div>
+				</div>
+				<div class="progress" style="background:#213046;height:35px;">
+					<div class="progress-bar" role="progressbar" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100" style="width:84%;background:#20baa0;">
+					  <span class="planet">Venus</span>
+					  <span class="percent">84%</span>
+					</div>
+				</div>
+				<div class="progress" style="background:#213046;height:35px;">
+					<div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" style="width:65%;background:#2e91d2;">
+					  <span class="planet">Earth</span>
+					  <span class="percent">65%</span>
+					</div>
+				</div>
+				<div class="progress" style="background:#213046;height:35px;">
+					<div class="progress-bar" role="progressbar" aria-valuenow="96" aria-valuemin="0" aria-valuemax="100" style="width:96%;background:#f5b343;">
+					  <span class="planet">Mars</span>
+					  <span class="percent">96%</span>
+					</div>
+				</div>
+				<div class="progress" style="background:#213046;height:35px;">
+					<div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" style="width:88%;background:#ed5b66;">
+					  <span class="planet">Jupiter</span>
+					  <span class="percent">88%</span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- partner section start -->
+	<div class="">
+		<h2 class="info-h1">OUR PARTNERS</h2>
+		<div class="line"><div class="dot-box "></div></div>
+		<div class="container">
+			<div class="row" style="margin-top:90px;">
+				<div class="col-md-2 border">
+				<img src="img/partner-logo1.png" height="176"width="276" class="partner-img">
+				</div>
+				<div class="col-md-2 border">
+				<img src="img/partner-logo2.png" height="176"width="276" class="partner-img">
+				</div>
+				<div class="col-md-2 border">
+				<img src="img/partner-logo3.png" height="176"width="276" class="partner-img">
+				</div>
+				<div class="col-md-2 border">
+				<img src="img/partner-logo4.png" height="176"width="276" class="partner-img">
+				</div>
+				<div class="col-md-2 border">
+				<img src="img/partner-logo5.png" height="176"width="276" class="partner-img">
+				</div>
+				<div class="col-md-2 border">
+				<img src="img/partner-logo6.png" height="176"width="276" class="partner-img">
+				</div>
+				<div class="col-md-2 border">
+				<img src="img/partner-logo7.png" height="176"width="276" class="partner-img">
+				</div>
+				<div class="col-md-2 border">
+				<img src="img/partner-logo8.png" height="176"width="276" class="partner-img">
+				</div>
+				<div class="col-md-2 border">
+				<img src="img/partner-logo1.png" height="176"width="276" class="partner-img">
+				</div>
+				<div class="col-md-2 border">
+				<img src="img/partner-logo2.png" height="176"width="276" class="partner-img">
+				</div>
+				<div class="col-md-2 border">
+				<img src="img/partner-logo3.png" height="176"width="276" class="partner-img">
+				</div>
+				<div class="col-md-2 border">
+				<img src="img/partner-logo4.png" height="176"width="276" class="partner-img">
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+</div>
+<!-- solar section end -->
+<div class="talente">
+	<div class="dot-image1"></div>
+	
+</div>
+<!-- footer section start-->
+<div class="footer">
+<div class="work">
+	<span class="fa fa-facebook work1"></span>
+	<span class="fa fa-twitter work2"></span>
+	<span class="fa fa-google-plus work3"></span>
+	<span class="fa fa-youtube work4"></span>
+	<span class="fa fa-linkedin work5"></span>
+	<span class="fa fa-dribbble work6"></span>
+</div>
+<div class="line3"></div>
+<div class="endn"><img src="img/logo.png"> <span style="color:#9eb4cc;">© 2018. All rights reserved. Done by Dan Fisher</span></div>
+</div>
+ <!--footer section end-->
+ 
+</body>
+</html>
